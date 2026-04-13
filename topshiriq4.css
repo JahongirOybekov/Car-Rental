@@ -1,0 +1,162 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Work Sans", sans-serif;
+}
+
+.main {
+    width: 100%;
+    height: 100vh;
+}
+
+nav {
+    width: 100%;
+    height: 80px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    margin: 0px 20px;
+}
+
+.tel i {
+    margin-right: 10px;
+    padding: 10px 20px 10px 5px;
+    background-color: blue;
+    border-radius: 50%;
+    color: snow;
+}
+
+.div1 {
+    text-align: center;
+    margin-top: 80px;
+}
+
+.html {
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.span1 {
+    padding: 4px;
+    color: rgb(118, 115, 115);
+
+}
+
+.div2 {
+    width: 1440px;
+    height: 623px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    margin-top: 70px;
+}
+
+.box1 {
+    width: 416px;
+    height: 503px;
+    border-radius: 20px;
+    margin-left: 60px;
+    margin-top: 60px;
+}
+
+form {
+    width: 416px;
+    height: 503px;
+    background-color: rgba(89, 55, 224, 1);
+    border-radius: 20px;
+    text-align: center;
+    padding: 10px;
+}
+
+form h2 {
+    margin: 20px;
+    text-align: center;
+    color: white;
+}
+
+select {
+    width: 336px;
+    height: 38px;
+    color: white;
+    margin: 9px;
+    border-radius: 15px;
+    font-size: 15px;
+    background-color: rgb(70, 84, 218);
+}
+
+input {
+    width: 336px;
+    height: 38px;
+    margin: 9px;
+    padding: 10px;
+    border-radius: 15px;
+    background-color: rgb(70, 84, 218);
+    color: white;
+}
+
+.t {
+    width: 336px;
+    height: 40px;
+    background-color: rgba(255, 158, 12, 1);
+    padding: 10px;
+    margin-top: 40px;
+}
+
+.box2 img {
+    width: 856px;
+    height: 503px;
+    margin-top: 60px;
+    border-radius: 20px;
+    margin-right: 40px;
+}
+.div3 {
+    width: 1296px;
+    height: 184px;
+    margin: auto;
+    margin-top: 40px;
+}
+
+.footer-top {
+    display: flex;
+    justify-content: space-between;
+    width: 1296px;
+    height: 48px;
+    margin-bottom: 60px;
+}
+.box3 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-top-address {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-top-email {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.footer-top-phone {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.div4{
+    width: 1440px;
+    height: 541px;
+    margin: auto;
+}
+.box4 h1{
+    text-align: center;
+}
